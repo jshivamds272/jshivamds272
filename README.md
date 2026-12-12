@@ -2,13 +2,20 @@
 
 # Shivam Joshi
 
-### Senior Data Scientist
+### Data Scientist · Fintech, Credit Risk & Applied AI
 
-**Modern AI, Machine Learning & Statistics**
+**Turning complex data into clear, responsible decisions.**
+
+<a href="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1100&color=2563EB&center=true&vCenter=true&width=760&lines=Credit+Risk+%26+Lending+Analytics;Machine+Learning+for+Financial+Decisions;Generative+AI%2C+RAG+%26+MCP;Predictive+Modeling+%26+Customer+Insights"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1100&color=2563EB&center=true&vCenter=true&width=760&lines=Credit+Risk+%26+Lending+Analytics;Machine+Learning+for+Financial+Decisions;Generative+AI%2C+RAG+%26+MCP;Predictive+Modeling+%26+Customer+Insights" alt="Credit risk, applied machine learning, generative AI, and analytics"></a>
+
+[About](#about) · [Explore by interest](#explore-by-interest) · [Featured work](#featured-work) · [How I work](#how-i-work) · [GitHub activity](#github-activity) · [Connect](#connect)
+
+[Explore projects](#featured-work) · [View GitHub activity](#github-activity) · [Connect on LinkedIn](https://www.linkedin.com/in/shivam-joshi-2339971b1/)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-joshi-2339971b1/)
 [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:joshishivam449@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Ahmedabad%2C_India-2E8B57?style=flat&logo=googlemaps&logoColor=white)](https://github.com/jshivamds272)
+![Profile views](https://komarev.com/ghpvc/?username=jshivamds272&label=Profile%20views&color=2563EB&style=flat)
 
 </div>
 
@@ -16,38 +23,152 @@
 
 ## About
 
-I’m a **Senior Data Scientist** working across modern AI technologies, machine learning, statistics, and data science. I build and evaluate analytical and AI systems that turn complex data into clear, responsible decisions.
+I’m a **Data Scientist with 4+ years of experience** working across fintech, machine learning, and decision science. I turn complex data into clear, decision-ready insights, with a focus on **credit risk, lending analytics, customer behavior, and forecasting**. My work spans the full analytical process—from framing business questions and preparing data to developing, evaluating, and communicating models.
 
-My expertise includes:
+My technical interests include **AI and machine-learning algorithms, statistical modeling, and SQL**, as well as emerging AI approaches such as **Generative AI (GenAI), Retrieval-Augmented Generation (RAG), agentic AI, the Model Context Protocol (MCP), and autoresearch workflows**. I aim to apply the right methods to each problem and build solutions that are useful, measurable, and trustworthy.
 
-- Modern AI systems and generative AI
-- Machine learning and deep learning
-- Statistical modeling and inference
-- Natural language processing
-- Retrieval-augmented generation (RAG)
-- Agentic AI and tool integrations
-- Model Context Protocol (MCP)
-- Forecasting, experimentation, and time-series analysis
-- Model evaluation, explainability, and trustworthy AI
+My areas of focus include:
+
+- **Machine learning and AI algorithms:** predictive modeling, model selection, and evaluation.
+- **Statistics and decision science:** statistical analysis, experimentation, forecasting, and evidence-based decisions.
+- **Data analysis:** SQL-driven data exploration, validation, and insight generation.
+- **Modern AI:** GenAI, RAG, agentic systems, MCP-based tool integrations, and autoresearch.
+- **Fintech analytics:** credit risk, lending decisions, customer behavior, and portfolio insights.
+
+<details>
+<summary><strong>My north star</strong> — the outcomes I care about</summary>
+
+- **Decision quality:** connect a model or analysis to a specific action, not just a score.
+- **Risk-aware performance:** evaluate trade-offs, calibration, segment behavior, and the cost of errors—not only a headline metric.
+- **Trust by design:** make assumptions visible and consider explainability, fairness, privacy, and monitoring from the start.
+
+</details>
+
+## Explore by interest
+
+Choose a topic to jump into a focused set of projects:
+
+<details>
+<summary><strong>Credit risk & financial decisioning</strong> — scorecards, lending, and market forecasts</summary>
+
+- [Credit Risk Modelling](https://github.com/jshivamds272/Credit-Risk-Modelling)
+- [Share Price Predictions](https://github.com/jshivamds272/Share-Price-Predictions)
+- [Bitcoin Price Forecasting](https://github.com/jshivamds272/Bitcoin-Price-Prediction-And-Forecasting)
+
+</details>
+
+<details>
+<summary><strong>Customer & predictive analytics</strong> — churn, survival, and forecasting</summary>
+
+- [Customer Churn & Survival Analysis](https://github.com/jshivamds272/Customer-Churn-Prediction-and-Survival-Analysis)
+- [Time-Series Projects](https://github.com/jshivamds272/Time-Series-Projects)
+- [Classification case study](https://github.com/jshivamds272/Case-Study-On-Classification)
+
+</details>
+
+<details>
+<summary><strong>Computer vision & applied data</strong> — image classification and exploratory analysis</summary>
+
+- [Diabetic Retinopathy Detection & Classification](https://github.com/jshivamds272/Detection-and-classification-of-Diabetic-Retinopathy)
+- [Olympic data analysis](https://github.com/jshivamds272/olympic-data_analysis-Web-App)
+- [Human Activity Recognition](https://github.com/jshivamds272/Human-Activity-Recognition)
+
+</details>
 
 ## Expertise
 
-| AI & intelligent systems | Data science | Engineering foundations |
+| AI & intelligent systems | Risk & decision science | Data & engineering foundations |
 | --- | --- | --- |
-| Machine learning · Deep learning · NLP | Statistics · Statistical modeling | Python · SQL |
-| Generative AI · RAG · Agentic AI | Predictive modeling · Forecasting | Data exploration · Visualization |
-| MCP · Tool integrations | Experimentation · Decision science | Feature engineering · Model evaluation |
-| Explainable AI · Responsible AI | Quantitative analysis | Git · APIs · Data pipelines |
+| Machine learning · Deep learning · NLP | Credit risk · Lending analytics · Scorecards | Python · SQL |
+| Generative AI · RAG · Agentic AI | Predictive modeling · Statistical modeling | Data exploration · Visualization |
+| **Model Context Protocol (MCP)** · Tool integrations | Customer analytics · Time-series forecasting | Model evaluation · Feature engineering |
+| Explainable AI · Model evaluation | Decision thresholds · Risk-aware validation | Mathematics · Statistics |
 
 ## Featured work
 
-- [Credit Risk Modelling](https://github.com/jshivamds272/Credit-Risk-Modelling) — lending risk, probability of default, and scorecards.
-- [Diabetic Retinopathy Detection & Classification](https://github.com/jshivamds272/Detection-and-classification-of-Diabetic-Retinopathy) — computer vision for retinal-image classification.
-- [Customer Churn & Survival Analysis](https://github.com/jshivamds272/Customer-Churn-Prediction-and-Survival-Analysis) — churn prediction and time-to-event analysis.
-- [Bitcoin Price Forecasting](https://github.com/jshivamds272/Bitcoin-Price-Prediction-And-Forecasting) — statistical and recurrent neural-network forecasting.
-- [Share Price Predictions](https://github.com/jshivamds272/Share-Price-Predictions) — financial-market prediction experiments.
-- [Time-Series Projects](https://github.com/jshivamds272/Time-Series-Projects) — statistical and deep-learning approaches to forecasting.
-- [Human Activity Recognition](https://github.com/jshivamds272/Human-Activity-Recognition) — applied machine learning and activity classification.
+A selection of applied projects across financial modeling, computer vision, customer analytics, and forecasting. Expand a project to see what it explores, then follow the repository link to browse the notebooks.
+
+<details>
+<summary><strong>Credit Risk Modelling</strong> — lending risk, probability of default, and scorecards</summary>
+
+Explores borrower and loan characteristics, default-risk estimation, and translating model output into a credit score. The project includes a scorecard mapped to a <strong>350–850 score range</strong> and a relationship between probability of default and score.
+
+[Open repository and scorecard](https://github.com/jshivamds272/Credit-Risk-Modelling)
+
+</details>
+
+<details>
+<summary><strong>Diabetic Retinopathy Detection & Classification</strong> — computer vision for retinal images</summary>
+
+A computer-vision project using retinal images from the APTOS 2019 blindness-detection dataset. The workflow explores transfer-learning features, autoencoder-based feature reduction, and classification of diabetic-retinopathy images.
+
+[Open repository and notebook](https://github.com/jshivamds272/Detection-and-classification-of-Diabetic-Retinopathy)
+
+</details>
+
+<details>
+<summary><strong>Customer Churn & Survival Analysis</strong> — customer retention and time-to-event analysis</summary>
+
+Explores churn prediction alongside survival analysis to understand customer retention patterns.
+
+[Open repository](https://github.com/jshivamds272/Customer-Churn-Prediction-and-Survival-Analysis)
+
+</details>
+
+<details>
+<summary><strong>Bitcoin Price Forecasting</strong> — ARIMA and LSTM experiments</summary>
+
+Forecasting experiments comparing statistical and recurrent neural-network approaches for Bitcoin prices.
+
+[Open repository](https://github.com/jshivamds272/Bitcoin-Price-Prediction-And-Forecasting)
+
+</details>
+
+<details>
+<summary><strong>Share Price Predictions</strong> — financial market prediction experiments</summary>
+
+Explore approaches to predicting share prices in this collection of financial-market experiments.
+
+[Open repository](https://github.com/jshivamds272/Share-Price-Predictions)
+
+</details>
+
+<details>
+<summary><strong>Time-Series Projects</strong> — statistical and deep-learning approaches</summary>
+
+A collection exploring different approaches to time-series analysis and forecasting.
+
+[Open repository](https://github.com/jshivamds272/Time-Series-Projects)
+
+</details>
+
+<details>
+<summary><strong>More projects</strong> — classification, NLP, activity recognition, and applied analysis</summary>
+
+- [Classification case study](https://github.com/jshivamds272/Case-Study-On-Classification)
+- [Spam mail predictor](https://github.com/jshivamds272/Spam-Mail-predictor)
+- [Human activity recognition](https://github.com/jshivamds272/Human-Activity-Recognition)
+- [Olympic data analysis](https://github.com/jshivamds272/olympic-data_analysis-Web-App)
+</details>
+
+## How I work
+
+<details>
+<summary><strong>From business question to dependable decision</strong> — expand the workflow</summary>
+
+1. **Frame the decision:** clarify who will use the work, what action it supports, and what success means.
+2. **Understand the data:** check definitions, coverage, quality, leakage risks, and the limits of the available evidence.
+3. **Build a useful baseline:** choose a method that fits the problem, then compare more complex approaches against it.
+4. **Evaluate the trade-offs:** consider calibration, threshold costs, segment performance, and explainability alongside predictive quality.
+5. **Communicate for action:** make findings understandable, document assumptions, and identify what should be monitored or revisited.
+
+</details>
+
+## Current interests
+
+- **Responsible AI for financial decisions** — explainability, validation, and practical risk controls.
+- **RAG and MCP-enabled workflows** — connecting language models to trusted context and useful tools.
+- **Customer and portfolio analytics** — translating behavior and risk signals into better decisions.
 
 ## GitHub activity
 
@@ -56,10 +177,10 @@ My expertise includes:
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=jshivamds272&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub profile statistics">
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jshivamds272&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
 
-[View my contribution activity](https://github.com/jshivamds272?tab=overview)
+[View my contribution activity on GitHub](https://github.com/jshivamds272?tab=overview)
 
 </div>
 
 ## Connect
 
-Interested in **AI, machine learning, statistics, or data science**? [Let’s connect on LinkedIn](https://www.linkedin.com/in/shivam-joshi-2339971b1/) or [send me an email](mailto:joshishivam449@gmail.com).
+Interested in **AI for fintech, credit risk, or applied machine learning**? [Let’s connect on LinkedIn](https://www.linkedin.com/in/shivam-joshi-2339971b1/) or [send me an email](mailto:joshishivam449@gmail.com).
