@@ -1,12 +1,13 @@
 # Shivam Joshi
 
-### Data Scientist | Fintech · Credit Risk · Predictive Analytics
+### Senior Data Scientist | AI-ML | Fintech · Credit Risk Modelling · Predictive Analytics
 
-I build practical data science solutions that turn complex data into clear, actionable insights. My work and interests span financial modeling, lending analytics, and machine learning for business problems.
+I build practical AI - ML solutions that turn complex data into clear, actionable insights. My work and interests span financial modeling, lending analytics, and machine learning for business problems.
 
 ## Focus areas
 
-- Credit risk and lending analytics
+- Agentic AI & GenAI for financial solutions
+- Credit Risk Modelling and lending analytics
 - Statistical modeling and machine learning
 - Time-series analysis and forecasting
 - Exploratory data analysis and insight communication
