@@ -2,7 +2,7 @@
 
 # Shivam Joshi
 
-### Data Scientist · Fintech, Credit Risk & Applied AI
+### Senior Data Scientist · Fintech, Credit Risk & Applied AI-ML
 
 **Turning complex data into clear, responsible decisions.**
 
@@ -29,11 +29,12 @@ I use emerging AI approaches such as **Generative AI (GenAI), Retrieval-Augmente
 
 My areas of focus include:
 
+- **Modern AI:** GenAI, RAG, agentic systems, MCP-based tool integrations, and Autoresearch.
+- **Fintech analytics:** credit risk, lending decisions, customer behavior, and portfolio insights.
 - **Machine learning and AI algorithms:** predictive modeling, model selection, and evaluation.
 - **Statistics and decision science:** statistical analysis, experimentation, forecasting, and evidence-based decisions.
 - **Data analysis:** SQL-driven data exploration, validation, and insight generation.
-- **Modern AI:** GenAI, RAG, agentic systems, MCP-based tool integrations, and Autoresearch.
-- **Fintech analytics:** credit risk, lending decisions, customer behavior, and portfolio insights.
+
 
 <details>
 <summary><strong>My north star</strong> — the outcomes I care about</summary>
