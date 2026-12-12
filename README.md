@@ -10,8 +10,9 @@
 
 [About](#about) · [Explore by interest](#explore-by-interest) · [Featured work](#featured-work) · [How I work](#how-i-work) · [GitHub activity](#github-activity) · [Connect](#connect)
 
-[Explore projects](#featured-work) · [View GitHub activity](#github-activity) · [Connect on LinkedIn](https://www.linkedin.com/in/shivam-joshi-2339971b1/)
+[Explore projects](#featured-work) · [View portfolio](https://jshivamds272.github.io) · [View GitHub activity](#github-activity) · [Connect on LinkedIn](https://www.linkedin.com/in/shivam-joshi-2339971b1/)
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_my_site-2563EB?style=flat&logo=google-chrome&logoColor=white)](https://jshivamds272.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-joshi-2339971b1/)
 [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:joshishivam449@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Ahmedabad%2C_India-2E8B57?style=flat&logo=googlemaps&logoColor=white)](https://github.com/jshivamds272)
