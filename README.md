@@ -169,7 +169,7 @@ A collection exploring different approaches to time-series analysis and forecast
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=jshivamds272&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub profile statistics">
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jshivamds272&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jshivamds272&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph">
+[View my contribution activity on GitHub](https://github.com/jshivamds272?tab=overview)
 
 </div>
 
