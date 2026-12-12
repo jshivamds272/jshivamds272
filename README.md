@@ -23,16 +23,16 @@
 
 ## About
 
-I’m a **Data Scientist with 4+ years of experience** working across fintech, machine learning, and decision science. I turn complex data into clear, decision-ready insights, with a focus on **credit risk, lending analytics, customer behavior, and forecasting**. My work spans the full analytical process—from framing business questions and preparing data to developing, evaluating, and communicating models.
+I’m a **Senior Data Scientist with 4+ years of experience** working across fintech, AI, machine learning, and decision science. I turn complex data into clear, decision-ready insights, with a focus on **credit risk, lending analytics, customer behaviour, and forecasting**. My work spans the full analytical process—from framing business questions and preparing data to developing, evaluating, and communicating models.
 
-My technical interests include **AI and machine-learning algorithms, statistical modeling, and SQL**, as well as emerging AI approaches such as **Generative AI (GenAI), Retrieval-Augmented Generation (RAG), agentic AI, the Model Context Protocol (MCP), and autoresearch workflows**. I aim to apply the right methods to each problem and build solutions that are useful, measurable, and trustworthy.
+I use emerging AI approaches such as **Generative AI (GenAI), Retrieval-Augmented Generation (RAG), agentic AI, the Model Context Protocol (MCP), and Autoresearch workflows**. I aim to apply the right methods to each problem and build solutions that are useful, measurable, and trustworthy.
 
 My areas of focus include:
 
 - **Machine learning and AI algorithms:** predictive modeling, model selection, and evaluation.
 - **Statistics and decision science:** statistical analysis, experimentation, forecasting, and evidence-based decisions.
 - **Data analysis:** SQL-driven data exploration, validation, and insight generation.
-- **Modern AI:** GenAI, RAG, agentic systems, MCP-based tool integrations, and autoresearch.
+- **Modern AI:** GenAI, RAG, agentic systems, MCP-based tool integrations, and Autoresearch.
 - **Fintech analytics:** credit risk, lending decisions, customer behavior, and portfolio insights.
 
 <details>
