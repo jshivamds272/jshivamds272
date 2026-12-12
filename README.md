@@ -2,15 +2,16 @@
 
 # Shivam Joshi
 
-### Senior Data Scientist · Fintech · 4+ years of experience
+### Senior Data Scientist · AI/ML for Fintech · 4+ years of experience
 
-<a href="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=620&lines=Credit+Risk+%26+Lending+Analytics;Machine+Learning+%26+Predictive+Modeling;Customer+Behavior+%26+Survival+Analysis;Time-Series+Forecasting+for+Financial+Data"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=620&lines=Credit+Risk+%26+Lending+Analytics;Machine+Learning+%26+Predictive+Modeling;Customer+Behavior+%26+Survival+Analysis;Time-Series+Forecasting+for+Financial+Data" alt="Areas of focus"></a>
+<a href="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=AI+%26+ML+for+Financial+Solutions;Credit+Risk+%26+Lending+Analytics;Generative+AI%2C+RAG+%26+Agentic+AI;Predictive+%26+Statistical+Modeling"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=AI+%26+ML+for+Financial+Solutions;Credit+Risk+%26+Lending+Analytics;Generative+AI%2C+RAG+%26+Agentic+AI;Predictive+%26+Statistical+Modeling" alt="AI, machine learning, fintech, and analytics focus areas"></a>
 
-[About](#about) · [Expertise](#expertise) · [Featured work](#featured-work) · [GitHub activity](#github-activity) · [Connect](#connect)
+[About](#about) · [Skills](#skills) · [Featured work](#featured-work) · [GitHub activity](#github-activity) · [Connect](#connect)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-joshi-2339971b1/)
 [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:joshishivam449@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Ahmedabad%2C_India-2E8B57?style=flat&logo=googlemaps&logoColor=white)](https://github.com/jshivamds272)
+![Profile views](https://komarev.com/ghpvc/?username=jshivamds272&label=Profile%20views&color=2563EB&style=flat)
 
 </div>
 
@@ -18,23 +19,21 @@
 
 ## About
 
-I’m a **Senior Data Scientist with 4+ years of experience in fintech**. I use statistical modeling and machine learning to turn financial and customer data into clear, decision-ready insights, with a focus on **credit risk, lending analytics, customer behavior, and forecasting**.
+I’m a **Senior Data Scientist with 4+ years of experience in fintech**, focused on applying **AI, machine learning, and statistical thinking to real financial problems**. I work across credit risk, lending analytics, customer behavior, and forecasting—turning complex data into practical insights that support better decisions.
 
-I care about the full path from understanding a business problem and exploring the data to evaluating a model and communicating what its results mean. I’m also interested in practical applications of generative AI in financial services.
+I’m especially interested in how **generative AI, retrieval-augmented generation (RAG), and agentic AI** can complement established financial models and help create more useful, responsible financial products. My goal is to help transform fintech through solutions that balance measurable business value, sound risk practices, and thoughtful use of data.
 
-## Expertise
+## Skills
 
-| Fintech & analytics | Data science & modeling |
-| --- | --- |
-| Credit risk and lending analytics | Statistical modeling and machine learning |
-| Customer churn and survival analysis | Time-series analysis and forecasting |
-| Financial data exploration | ARIMA and LSTM |
-
-**Working toolkit:** Python · Jupyter · Exploratory data analysis · Predictive modeling · Data visualization
+| AI & machine learning | Financial & statistical modeling | Programming & foundations |
+| --- | --- | --- |
+| Agentic AI · Generative AI · RAG | Credit risk modelling · Lending analytics | Python · SQL |
+| Machine learning · Deep learning | Statistical modelling · Predictive modeling | Statistics · Mathematics |
+| NLP · Explainable AI · Model evaluation | Time-series forecasting · Customer analytics | Data exploration · Visualization |
 
 ## Featured work
 
-A selection of projects across risk, customer analytics, and forecasting. Open a project to explore the notebooks and approach.
+Explore projects across risk, customer analytics, and forecasting. Select a project to view its notebooks and approach.
 
 | Project | What it explores |
 | --- | --- |
@@ -67,4 +66,4 @@ A selection of projects across risk, customer analytics, and forecasting. Open a
 
 ## Connect
 
-Interested in fintech, credit risk, or applied machine learning? [Let’s connect on LinkedIn](https://www.linkedin.com/in/shivam-joshi-2339971b1/) or [send me an email](mailto:joshishivam449@gmail.com).
+Interested in **AI for fintech, credit risk, or applied machine learning**? [Let’s connect on LinkedIn](https://www.linkedin.com/in/shivam-joshi-2339971b1/) or [send me an email](mailto:joshishivam449@gmail.com).
