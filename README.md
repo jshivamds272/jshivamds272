@@ -1,21 +1,29 @@
-# Hi, I'm Shivam Joshi
+# Shivam Joshi
 
-I'm a Data Scientist focused on fintech, credit risk, financial modeling, and predictive analytics. I enjoy turning complex data into practical insights and building models that support better business decisions.
+### Data Scientist | Fintech · Credit Risk · Predictive Analytics
 
-## Areas of focus
+I build practical data science solutions that turn complex data into clear, actionable insights. My work and interests span financial modeling, lending analytics, and machine learning for business problems.
+
+## Focus areas
 
 - Credit risk and lending analytics
 - Statistical modeling and machine learning
 - Time-series analysis and forecasting
-- Exploratory data analysis and communicating insights
+- Exploratory data analysis and insight communication
 
-## Selected projects
+## Featured projects
 
-- [Credit Risk Modelling](https://github.com/jshivamds272/Credit-Risk-Modelling) — Loan and credit-risk analysis.
-- [Customer Churn Prediction & Survival Analysis](https://github.com/jshivamds272/Customer-Churn-Prediction-and-Survival-Analysis) — Customer churn modeling and survival analysis.
-- [Share Price Predictions](https://github.com/jshivamds272/Share-Price-Predictions) — Experiments in share-price prediction.
-- [Bitcoin Price Forecasting](https://github.com/jshivamds272/Bitcoin-Price-Prediction-And-Forecasting) — Forecasting experiments with ARIMA and LSTM.
-- [Time Series Projects](https://github.com/jshivamds272/Time-Series-Projects) — Statistical and deep-learning approaches to time-series data.
+| Project | Focus |
+| --- | --- |
+| [Credit Risk Modelling](https://github.com/jshivamds272/Credit-Risk-Modelling) | Credit and loan-risk analysis |
+| [Share Price Predictions](https://github.com/jshivamds272/Share-Price-Predictions) | Financial market prediction experiments |
+| [Customer Churn Prediction & Survival Analysis](https://github.com/jshivamds272/Customer-Churn-Prediction-and-Survival-Analysis) | Churn modeling and survival analysis |
+| [Bitcoin Price Forecasting](https://github.com/jshivamds272/Bitcoin-Price-Prediction-And-Forecasting) | ARIMA and LSTM forecasting experiments |
+| [Time Series Projects](https://github.com/jshivamds272/Time-Series-Projects) | Statistical and deep-learning approaches to time-series data |
+
+## Methods
+
+Python · Statistical modeling · Machine learning · Time-series forecasting · ARIMA · LSTM · Exploratory data analysis
 
 ## Connect
 
