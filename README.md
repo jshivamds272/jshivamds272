@@ -8,7 +8,9 @@
 
 <a href="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1100&color=2563EB&center=true&vCenter=true&width=760&lines=Credit+Risk+%26+Lending+Analytics;Machine+Learning+for+Financial+Decisions;Generative+AI%2C+RAG+%26+MCP;Predictive+Modeling+%26+Customer+Insights"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1100&color=2563EB&center=true&vCenter=true&width=760&lines=Credit+Risk+%26+Lending+Analytics;Machine+Learning+for+Financial+Decisions;Generative+AI%2C+RAG+%26+MCP;Predictive+Modeling+%26+Customer+Insights" alt="Credit risk, applied machine learning, generative AI, and analytics"></a>
 
-[About](#about) · [Expertise](#expertise) · [Featured work](#featured-work) · [How I work](#how-i-work) · [GitHub activity](#github-activity) · [Connect](#connect)
+[About](#about) · [Explore by interest](#explore-by-interest) · [Featured work](#featured-work) · [How I work](#how-i-work) · [GitHub activity](#github-activity) · [Connect](#connect)
+
+[Explore projects](#featured-work) · [View GitHub activity](#github-activity) · [Connect on LinkedIn](https://www.linkedin.com/in/shivam-joshi-2339971b1/)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-joshi-2339971b1/)
 [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:joshishivam449@gmail.com)
@@ -34,6 +36,37 @@ I also explore **Generative AI, retrieval-augmented generation (RAG), agentic wo
 
 </details>
 
+## Explore by interest
+
+Choose a topic to jump into a focused set of projects:
+
+<details>
+<summary><strong>Credit risk & financial decisioning</strong> — scorecards, lending, and market forecasts</summary>
+
+- [Credit Risk Modelling](https://github.com/jshivamds272/Credit-Risk-Modelling)
+- [Share Price Predictions](https://github.com/jshivamds272/Share-Price-Predictions)
+- [Bitcoin Price Forecasting](https://github.com/jshivamds272/Bitcoin-Price-Prediction-And-Forecasting)
+
+</details>
+
+<details>
+<summary><strong>Customer & predictive analytics</strong> — churn, survival, and forecasting</summary>
+
+- [Customer Churn & Survival Analysis](https://github.com/jshivamds272/Customer-Churn-Prediction-and-Survival-Analysis)
+- [Time-Series Projects](https://github.com/jshivamds272/Time-Series-Projects)
+- [Classification case study](https://github.com/jshivamds272/Case-Study-On-Classification)
+
+</details>
+
+<details>
+<summary><strong>Computer vision & applied data</strong> — image classification and exploratory analysis</summary>
+
+- [Diabetic Retinopathy Detection & Classification](https://github.com/jshivamds272/Detection-and-classification-of-Diabetic-Retinopathy)
+- [Olympic data analysis](https://github.com/jshivamds272/olympic-data_analysis-Web-App)
+- [Human Activity Recognition](https://github.com/jshivamds272/Human-Activity-Recognition)
+
+</details>
+
 ## Expertise
 
 | AI & intelligent systems | Risk & decision science | Data & engineering foundations |
@@ -45,31 +78,59 @@ I also explore **Generative AI, retrieval-augmented generation (RAG), agentic wo
 
 ## Featured work
 
-A selection of applied projects across financial modeling, computer vision, customer analytics, and forecasting. Expand a project for the problem and approach, or open its repository to explore the notebooks.
-
-| # | Project | Focus |
-| --- | --- | --- |
-| 1 | [Credit Risk Modelling](https://github.com/jshivamds272/Credit-Risk-Modelling) | Lending risk features, probability of default, and credit scorecard design |
-| 2 | [Diabetic Retinopathy Detection & Classification](https://github.com/jshivamds272/Detection-and-classification-of-Diabetic-Retinopathy) | Retinal-image classification using transfer-learning features and autoencoder-based reduction |
-| 3 | [Customer Churn & Survival Analysis](https://github.com/jshivamds272/Customer-Churn-Prediction-and-Survival-Analysis) | Customer churn prediction and survival analysis |
-| 4 | [Bitcoin Price Forecasting](https://github.com/jshivamds272/Bitcoin-Price-Prediction-And-Forecasting) | ARIMA and LSTM forecasting experiments |
-| 5 | [Share Price Predictions](https://github.com/jshivamds272/Share-Price-Predictions) | Financial market prediction experiments |
-| 6 | [Time-Series Projects](https://github.com/jshivamds272/Time-Series-Projects) | Statistical and deep-learning approaches to time series |
+A selection of applied projects across financial modeling, computer vision, customer analytics, and forecasting. Expand a project to see what it explores, then follow the repository link to browse the notebooks.
 
 <details>
-<summary><strong>Project notes</strong> — open for a closer look</summary>
+<summary><strong>Credit Risk Modelling</strong> — lending risk, probability of default, and scorecards</summary>
 
-### Credit Risk Modelling
+Explores borrower and loan characteristics, default-risk estimation, and translating model output into a credit score. The project includes a scorecard mapped to a <strong>350–850 score range</strong> and a relationship between probability of default and score.
 
-Explores borrower and loan characteristics, default-risk estimation, and translating model output into a credit score. The project includes a scorecard mapped to a **350–850 score range** and a relationship between probability of default and score.
+[Open repository and scorecard](https://github.com/jshivamds272/Credit-Risk-Modelling)
 
-**Explore:** [Repository and scorecard](https://github.com/jshivamds272/Credit-Risk-Modelling)
+</details>
 
-### Diabetic Retinopathy Detection & Classification
+<details>
+<summary><strong>Diabetic Retinopathy Detection & Classification</strong> — computer vision for retinal images</summary>
 
 A computer-vision project using retinal images from the APTOS 2019 blindness-detection dataset. The workflow explores transfer-learning features, autoencoder-based feature reduction, and classification of diabetic-retinopathy images.
 
-**Explore:** [Repository and notebook](https://github.com/jshivamds272/Detection-and-classification-of-Diabetic-Retinopathy)
+[Open repository and notebook](https://github.com/jshivamds272/Detection-and-classification-of-Diabetic-Retinopathy)
+
+</details>
+
+<details>
+<summary><strong>Customer Churn & Survival Analysis</strong> — customer retention and time-to-event analysis</summary>
+
+Explores churn prediction alongside survival analysis to understand customer retention patterns.
+
+[Open repository](https://github.com/jshivamds272/Customer-Churn-Prediction-and-Survival-Analysis)
+
+</details>
+
+<details>
+<summary><strong>Bitcoin Price Forecasting</strong> — ARIMA and LSTM experiments</summary>
+
+Forecasting experiments comparing statistical and recurrent neural-network approaches for Bitcoin prices.
+
+[Open repository](https://github.com/jshivamds272/Bitcoin-Price-Prediction-And-Forecasting)
+
+</details>
+
+<details>
+<summary><strong>Share Price Predictions</strong> — financial market prediction experiments</summary>
+
+Explore approaches to predicting share prices in this collection of financial-market experiments.
+
+[Open repository](https://github.com/jshivamds272/Share-Price-Predictions)
+
+</details>
+
+<details>
+<summary><strong>Time-Series Projects</strong> — statistical and deep-learning approaches</summary>
+
+A collection exploring different approaches to time-series analysis and forecasting.
+
+[Open repository](https://github.com/jshivamds272/Time-Series-Projects)
 
 </details>
 
@@ -80,7 +141,6 @@ A computer-vision project using retinal images from the APTOS 2019 blindness-det
 - [Spam mail predictor](https://github.com/jshivamds272/Spam-Mail-predictor)
 - [Human activity recognition](https://github.com/jshivamds272/Human-Activity-Recognition)
 - [Olympic data analysis](https://github.com/jshivamds272/olympic-data_analysis-Web-App)
-
 </details>
 
 ## How I work
