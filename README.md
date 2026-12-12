@@ -28,4 +28,4 @@ Python · Statistical modeling · Machine learning · Time-series forecasting ·
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/shivam-joshi-2339971b1/)
+[Email me at joshishivam449@gmail.com](mailto:joshishivam449@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shivam-joshi-2339971b1/)
