@@ -8,7 +8,7 @@
 
 <a href="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1100&color=2563EB&center=true&vCenter=true&width=760&lines=Credit+Risk+%26+Lending+Analytics;Machine+Learning+for+Financial+Decisions;Generative+AI%2C+RAG+%26+MCP;Predictive+Modeling+%26+Customer+Insights"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1100&color=2563EB&center=true&vCenter=true&width=760&lines=Credit+Risk+%26+Lending+Analytics;Machine+Learning+for+Financial+Decisions;Generative+AI%2C+RAG+%26+MCP;Predictive+Modeling+%26+Customer+Insights" alt="Credit risk, applied machine learning, generative AI, and analytics"></a>
 
-[About](#about) · [Explore by interest](#explore-by-interest) · [Featured work](#featured-work) · [How I work](#how-i-work) · [GitHub activity](#github-activity) · [Connect](#connect)
+[About](#about) · [Areas of focus](#areas-of-focus) · [Expertise](#expertise) · [Explore by interest](#explore-by-interest) · [Featured work](#featured-work) · [How I work](#how-i-work) · [GitHub activity](#github-activity) · [Connect](#connect)
 
 [Explore projects](#featured-work) · [View portfolio](https://jshivamds272.github.io) · [View GitHub activity](#github-activity) · [Connect on LinkedIn](https://www.linkedin.com/in/shivam-joshi-2339971b1/)
 
@@ -28,13 +28,45 @@ I’m a **Senior Data Scientist with 4+ years of experience** working across fin
 
 I use emerging AI approaches such as **Generative AI (GenAI), Retrieval-Augmented Generation (RAG), agentic AI, the Model Context Protocol (MCP), and Autoresearch workflows**. I aim to apply the right methods to each problem and build solutions that are useful, measurable, and trustworthy.
 
-My areas of focus include:
+## Areas of focus
 
-- **Modern AI:** GenAI, RAG, agentic systems, MCP-based tool integrations, and Autoresearch.
-- **Fintech analytics:** credit risk, lending decisions, customer behavior, and portfolio insights.
-- **Machine learning and AI algorithms:** predictive modeling, model selection, and evaluation.
-- **Statistics and decision science:** statistical analysis, experimentation, forecasting, and evidence-based decisions.
-- **Data analysis:** SQL-driven data exploration, validation, and insight generation.
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### AI & intelligent systems
+
+<strong>What I build</strong><br>
+Generative AI applications, RAG pipelines, agentic workflows, MCP integrations, and Autoresearch systems.
+
+<strong>How I add value</strong><br>
+Connecting language models to trusted data, practical tools, and measurable business outcomes.
+
+</td>
+<td width="33%" valign="top">
+
+### Fintech & risk
+
+<strong>What I build</strong><br>
+Credit-risk models, lending analytics, scorecards, portfolio monitoring, and customer insights.
+
+<strong>How I add value</strong><br>
+Turning model outputs into defensible decisions with clear risk thresholds and controls.
+
+</td>
+<td width="33%" valign="top">
+
+### Analytics & data
+
+<strong>What I build</strong><br>
+Predictive models, forecasting, segmentation, experimentation, and decision-support analysis.
+
+<strong>How I add value</strong><br>
+Combining statistical rigor with clean data, transparent assumptions, and actionable communication.
+
+</td>
+</tr>
+</table>
 
 
 <details>
@@ -79,12 +111,35 @@ Choose a topic to jump into a focused set of projects:
 
 ## Expertise
 
-| AI & intelligent systems | Risk & decision science | Data & engineering foundations |
-| --- | --- | --- |
-| Machine learning · Deep learning · NLP | Credit risk · Lending analytics · Scorecards | Python · SQL |
-| Generative AI · RAG · Agentic AI | Predictive modeling · Statistical modeling | Data exploration · Visualization |
-| **Model Context Protocol (MCP)** · Tool integrations | Customer analytics · Time-series forecasting | Model evaluation · Feature engineering |
-| Explainable AI · Model evaluation | Decision thresholds · Risk-aware validation | Mathematics · Statistics |
+<details open>
+<summary><strong>AI & intelligent systems</strong> — from model development to production-ready AI workflows</summary>
+
+- **Core:** Machine learning, deep learning, NLP, generative AI, RAG, and agentic AI
+- **Integrations:** Model Context Protocol (MCP), tool calling, retrieval systems, and Autoresearch
+- **Responsible AI:** Explainability, evaluation, monitoring, privacy, and risk-aware validation
+- **Delivery:** Baseline development, model selection, experimentation, and performance analysis
+
+</details>
+
+<details>
+<summary><strong>Credit risk & decision science</strong> — analytics that support confident lending decisions</summary>
+
+- **Risk modeling:** Probability of default, scorecards, lending decisions, and portfolio analysis
+- **Decision design:** Threshold selection, loss trade-offs, calibration, and segment-level evaluation
+- **Customer analytics:** Churn, survival analysis, behavioral segmentation, and customer lifetime value
+- **Statistical methods:** Hypothesis testing, forecasting, causal reasoning, and uncertainty analysis
+
+</details>
+
+<details>
+<summary><strong>Data & engineering foundations</strong> — reliable analysis from raw data to insight</summary>
+
+- **Languages:** Python and SQL
+- **Data work:** Exploration, cleaning, validation, feature engineering, and visualization
+- **Modeling:** Statistical modeling, time-series forecasting, classification, and model evaluation
+- **Engineering:** Reproducible notebooks, documentation, versioned workflows, and stakeholder-ready outputs
+
+</details>
 
 ## Featured work
 
